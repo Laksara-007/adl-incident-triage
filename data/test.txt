@@ -1,0 +1,84 @@
+[access]
+After replacing my phone I cannot pass the authenticator challenge
+My new password works on email but login to the library is denied
+Account renewal failed and my sign in was suspended
+Temporary verification code expires instantly
+My staff account needs permission to see research files
+The password recovery link says already used
+Single sign on rejects my credentials on two browsers
+My ID is missing from the campus identity provider
+The MFA prompt is sent to a retired device
+Password rotation now rejects every new password
+A locked username prevents login to the course portal
+I no longer have permission to access the grading system
+The token for two factor authentication is out of sync
+User account activation requires another email
+I cannot authenticate after a legal name change
+My password reset email is empty
+Account role changed from tutor to guest
+I need to enrol another sign in factor
+Permission to enter the digital archive was revoked
+The login code for the guest account was rejected
+[network]
+All PCs in the science lab lost network connectivity this afternoon
+The Wi-Fi signal disappears near the main stairs
+Every room in the hostel reports an internet outage
+The campus VPN tunnel keeps breaking on mobile data
+High packet loss affects video calls across campus
+Only the wired network works in the cafeteria
+The WiFi network disappears when the room fills
+Several floors of the tower cannot reach the internet
+Visitors connect to wireless but DNS lookups fail
+The Ethernet connection in the classroom is unstable
+All network ports in the seminar room went offline
+Internet is unusably slow for everyone at the clinic
+The research block router has lost its connection
+Dorm residents receive no IP address on the wireless network
+Multiple campus access points have lost power
+VPN users cannot reach internal network addresses
+Lab machines report no internet after the morning restart
+There is a severe latency spike on our wired connection
+New computers fail to obtain DHCP leases on campus
+The guest wireless signal is too weak for lectures
+[application]
+The coursework portal returns an error on upload while other sites work
+The module list is blank in the learning platform
+A Moodle quiz gives the wrong total
+Calendar events are one hour late in the application
+Dashboard report export hangs at sixty percent
+The admissions form loses changes on save
+Library catalogue search only returns the first record
+Exam submission page gives a 503 error
+The registration portal lists duplicate classes
+Moodle file download produces an empty document
+Gradebook does not display published results
+Lecture playback stops when seeking forward
+The timetable website has a broken link
+Email freezes while saving an attachment
+The attendance dashboard counts students twice
+Coursework submission button stays disabled
+Payroll application crashes when importing rows
+Course enrolment form returns the wrong year
+The student portal shows a corrupted layout
+Online quiz timer continues after submission
+[device]
+The lab laptop does not power on with a working charger
+A thin line appeared across the monitor
+The keyboard space bar is missing
+Printer refuses to take the next sheet
+The ceiling projector lamp has burnt out
+My mouse scroll wheel no longer works
+The microphone cuts out when the cable moves
+Webcam shows only a green image
+Computer fan rattles after boot
+A USB port has snapped off the docking station
+The tablet battery leaks during charging
+Library scanner tears every sheet of paper
+The charger plug has a bent pin
+The lecture room HDMI cable is frayed
+The desktop has no power light
+My laptop hinge is cracked
+The headset has a broken earpiece
+Printer ink is smearing onto paper
+The external monitor flickers after warming up
+A stuck power button prevents the laptop starting

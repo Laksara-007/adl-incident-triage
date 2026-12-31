@@ -1,0 +1,5 @@
+{
+  "message": "All computers in lab B lost network access. Students in lab A can still connect. Contact pat@example.invalid.",
+  "contact": "Pat Example",
+  "student_id": "ST123456"
+}

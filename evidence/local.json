@@ -1,0 +1,220 @@
+{
+  "mode": "local classifier, simulated foundation model and dependencies",
+  "training_count": 120,
+  "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+  "development": {
+    "count": 16,
+    "correct": 16,
+    "macro_f1": 1.0,
+    "network_cases": 4,
+    "network_recall": 1.0,
+    "per_team_f1": {
+      "access": 1.0,
+      "network": 1.0,
+      "application": 1.0,
+      "device": 1.0
+    },
+    "confusion": {
+      "access": {
+        "access": 4,
+        "network": 0,
+        "application": 0,
+        "device": 0,
+        "manual": 0
+      },
+      "network": {
+        "access": 0,
+        "network": 4,
+        "application": 0,
+        "device": 0,
+        "manual": 0
+      },
+      "application": {
+        "access": 0,
+        "network": 0,
+        "application": 4,
+        "device": 0,
+        "manual": 0
+      },
+      "device": {
+        "access": 0,
+        "network": 0,
+        "application": 0,
+        "device": 4,
+        "manual": 0
+      }
+    }
+  },
+  "held_out": {
+    "count": 80,
+    "correct": 80,
+    "macro_f1": 1.0,
+    "network_cases": 20,
+    "network_recall": 1.0,
+    "per_team_f1": {
+      "access": 1.0,
+      "network": 1.0,
+      "application": 1.0,
+      "device": 1.0
+    },
+    "confusion": {
+      "access": {
+        "access": 20,
+        "network": 0,
+        "application": 0,
+        "device": 0,
+        "manual": 0
+      },
+      "network": {
+        "access": 0,
+        "network": 20,
+        "application": 0,
+        "device": 0,
+        "manual": 0
+      },
+      "application": {
+        "access": 0,
+        "network": 0,
+        "application": 20,
+        "device": 0,
+        "manual": 0
+      },
+      "device": {
+        "access": 0,
+        "network": 0,
+        "application": 0,
+        "device": 20,
+        "manual": 0
+      }
+    }
+  },
+  "challenge": {
+    "count": 16,
+    "correct": 9,
+    "macro_f1": 0.55,
+    "network_cases": 4,
+    "network_recall": 0.75,
+    "per_team_f1": {
+      "access": 0.8,
+      "network": 0.6,
+      "application": 0.4,
+      "device": 0.4
+    },
+    "confusion": {
+      "access": {
+        "access": 4,
+        "network": 0,
+        "application": 0,
+        "device": 0,
+        "manual": 0
+      },
+      "network": {
+        "access": 1,
+        "network": 3,
+        "application": 0,
+        "device": 0,
+        "manual": 0
+      },
+      "application": {
+        "access": 1,
+        "network": 1,
+        "application": 1,
+        "device": 0,
+        "manual": 1
+      },
+      "device": {
+        "access": 0,
+        "network": 2,
+        "application": 0,
+        "device": 1,
+        "manual": 1
+      }
+    }
+  },
+  "bad_model": {
+    "method": "predict device for every case",
+    "metrics": {
+      "count": 80,
+      "correct": 20,
+      "macro_f1": 0.1,
+      "network_cases": 20,
+      "network_recall": 0.0,
+      "per_team_f1": {
+        "access": 0.0,
+        "network": 0.0,
+        "application": 0.0,
+        "device": 0.4
+      },
+      "confusion": {
+        "access": {
+          "access": 0,
+          "network": 0,
+          "application": 0,
+          "device": 20,
+          "manual": 0
+        },
+        "network": {
+          "access": 0,
+          "network": 0,
+          "application": 0,
+          "device": 20,
+          "manual": 0
+        },
+        "application": {
+          "access": 0,
+          "network": 0,
+          "application": 0,
+          "device": 20,
+          "manual": 0
+        },
+        "device": {
+          "access": 0,
+          "network": 0,
+          "application": 0,
+          "device": 20,
+          "manual": 0
+        }
+      }
+    },
+    "registration_calls": 0,
+    "decision": "REJECTED"
+  },
+  "sanitised_input": "All computers in lab B lost network access. Students in lab A can still connect. Contact [email]",
+  "fixture": {
+    "decision": "analyst_review",
+    "routing": {
+      "team": "network",
+      "version": "rehearsal",
+      "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+      "similarity": 0.40395
+    },
+    "handover": {
+      "symptoms": "All computers in lab B lost network access.",
+      "impact": "Students in lab A can still connect.",
+      "unknowns": "Cause and recovery time"
+    },
+    "status": "draft_ready"
+  },
+  "unsafe": {
+    "decision": "analyst_review",
+    "routing": {
+      "team": "network",
+      "version": "rehearsal",
+      "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+      "similarity": 0.40395
+    },
+    "handover": null,
+    "status": "invalid_or_unsafe_output"
+  },
+  "timeout": {
+    "decision": "analyst_review",
+    "routing": {
+      "team": "network",
+      "version": "rehearsal",
+      "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+      "similarity": 0.40395
+    },
+    "handover": null,
+    "status": "manual_handover"
+  }
+}

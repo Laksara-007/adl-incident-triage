@@ -1,0 +1,22 @@
+test_compiled_aws_code (tests.test_service.DeploymentTests.test_compiled_aws_code) ... ok
+test_separate_release (tests.test_service.DeploymentTests.test_separate_release) ... ok
+test_unapproved_never_publishes (tests.test_service.DeploymentTests.test_unapproved_never_publishes) ... ok
+test_both_gate_conditions (tests.test_service.ModelTests.test_both_gate_conditions) ... ok
+test_failed_model_cannot_register (tests.test_service.ModelTests.test_failed_model_cannot_register) ... ok
+test_metrics (tests.test_service.ModelTests.test_metrics) ... ok
+test_release_examples (tests.test_service.ModelTests.test_release_examples) ... ok
+test_splits (tests.test_service.ModelTests.test_splits) ... ok
+test_unknown_ticket_abstains (tests.test_service.ModelTests.test_unknown_ticket_abstains) ... ok
+test_dependency_timeout (tests.test_service.SafetyTests.test_dependency_timeout) ... ok
+test_fields_and_grounding (tests.test_service.SafetyTests.test_fields_and_grounding) ... ok
+test_guardrail_intervention (tests.test_service.SafetyTests.test_guardrail_intervention) ... ok
+test_guardrail_required (tests.test_service.SafetyTests.test_guardrail_required) ... ok
+test_no_invocation_on_block (tests.test_service.SafetyTests.test_no_invocation_on_block) ... ok
+test_no_raw_contact_in_calls (tests.test_service.SafetyTests.test_no_raw_contact_in_calls) ... ok
+test_unsafe_field_suppressed (tests.test_service.SafetyTests.test_unsafe_field_suppressed) ... ok
+test_wrong_version (tests.test_service.SafetyTests.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.014s
+
+OK

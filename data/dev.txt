@@ -1,0 +1,20 @@
+[access]
+I can log in but my account lacks permission to edit project files
+The authenticator will not accept my token
+The verification message went to my old email address
+Campus identity activation is blocked
+[network]
+My wired connection drops in the library
+Lab machines report no usable IP address
+Campus WiFi keeps disappearing during tutorials
+The VPN connection is very slow
+[application]
+The timetable page shows another faculty
+The finance portal cannot export PDF reports
+The exam application says server error
+The dashboard freezes when I select a course
+[device]
+My notebook battery is swollen
+Two keys came off the keyboard
+The projector makes a grinding noise
+The staff printer keeps tearing paper

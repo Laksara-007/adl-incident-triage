@@ -1,0 +1,20 @@
+[access]
+After the name change I cannot see the protected module but my classmates can
+The login page works but the one time number from the app is always refused
+My second factor works but the portal denies my staff role
+My credentials need to be renewed before tomorrow
+[network]
+Both buildings are cut off from the outside world
+Wired workstations work but wireless devices all show limited service
+The dashboard fails to load for everyone because the campus DNS is down
+VPN is down across all departments even after a password reset
+[application]
+The screen turns blank only when I export my timetable
+I receive copies of every receipt twice after submitting a booking
+The attendance portal duplicates my account after login
+Saving an attachment closes the mail client even when connected to the network
+[device]
+No lights come on when I plug it in
+The lecture room display remains dark even with another HDMI lead
+My wireless keyboard loses letters unless I push hard
+A crack spreads across the touchscreen

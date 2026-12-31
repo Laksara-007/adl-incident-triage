@@ -1,0 +1,124 @@
+[access]
+Password expired during the semester break
+My sign in password is rejected
+Reset password message never arrived
+Cannot log in using my campus account
+Multi factor sign in code not accepted
+Authenticator lost after a phone change
+Forgot password for student email login
+Campus identity account locked after attempts
+Unable to authenticate on single sign on
+Second factor prompt never arrives
+Account disabled after leave of absence
+Student login blocked on every computer
+Lost access to my student account
+Permission denied for library database
+I need access to the restricted course folder
+Staff role is missing from my account
+Password reset link expired
+MFA token expired during sign in
+Email verification code invalid
+Account activation link missing
+No permission to edit the shared drive
+Authorisation fails with valid credentials
+Unable to enrol a new authenticator
+Reset my two factor authentication
+Student account locked after failed logins
+Campus login rejected as unknown user
+Identity provider reports invalid credentials
+Cannot sign in after changing username
+Authenticator app gives incorrect codes
+Please restore my access to the course
+[network]
+The wireless network is down across the campus
+All lab computers lost internet connectivity
+WiFi disconnects repeatedly in the library
+No internet connection from the residence hall
+Network outage in the computer lab
+Wireless signal drops outside the auditorium
+Network connection lost on every floor
+All Ethernet ports are offline
+Wi-Fi unavailable in the lecture theatre
+Several computers cannot reach the internet
+Campus network has high latency
+VPN connection fails from the dorm
+Internet access lost for all staff
+Packet loss on the campus network
+WiFi connected but no internet
+DNS lookup fails on lab computers
+Weak wireless signal in the library
+Access points offline in the engineering block
+Lab switch lost connectivity
+Ethernet link drops every few minutes
+VPN tunnel disconnects after connection
+No network connectivity on the entire floor
+Internet outage across several buildings
+IP address missing after joining WiFi
+Campus DHCP server fails to assign addresses
+Network is slow for all students
+Wired network cuts out repeatedly
+WiFi network missing from available connections
+Cannot connect to campus wireless
+Multiple labs offline after a router outage
+[application]
+Coursework upload fails with an error
+Student portal displays a blank page
+The learning platform freezes on submission
+Error opening an assignment in Moodle
+Application crashes when exporting a report
+Timetable portal loads the wrong schedule
+Attendance application returns a server error
+Online quiz page stops responding
+Gradebook shows incorrect marks
+Cannot upload attachments to the portal
+Assignment submission button missing
+Library catalogue search returns an error
+Web application loads an empty dashboard
+Moodle course page keeps loading
+CSV export fails in the finance application
+The registration form crashes on save
+Email application freezes when opening mail
+Online exam portal shows a 500 error
+Course enrolment page is blank
+Gradebook export missing data
+Calendar application duplicates events
+Lecture playback fails in the browser
+Assignment upload never completes
+Course website has a broken download link
+Moodle quiz timer is wrong
+Unable to submit the coursework form
+The dashboard shows stale results
+Student portal times out during registration
+Application crashes while saving a document
+Report download gives an error page
+[device]
+Laptop will not power on
+Projector lamp flickers
+Keyboard has stuck keys
+Printer jammed in the corridor
+Desktop computer does not boot
+Monitor screen is dark
+Damaged laptop charger
+Battery will not charge
+The webcam is not detected
+Mouse buttons are broken
+Laptop screen is cracked
+Printer cannot feed paper
+Microphone makes a buzzing sound
+Desktop power supply failed
+Charging port on laptop is loose
+Projector shows no HDMI signal
+Broken keys on the external keyboard
+Scanner has a paper jam
+Monitor cable is damaged
+The battery drains very quickly
+Computer fan makes a loud noise
+Desktop screen flickers at startup
+Printer cartridge is leaking
+Mouse pointer jumps on the lab PC
+Laptop overheats and shuts down
+Webcam image is distorted
+Headset microphone has stopped working
+Docking station has a broken USB port
+Tablet will not turn on
+Projector does not power up

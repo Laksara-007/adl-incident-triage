@@ -1,0 +1,33 @@
+{
+  "time": "2026-12-31T16:11:12+00:00",
+  "mode": "captured AWS signed inference + live GitHub SDK",
+  "sanitised": "All computers in lab B lost network access. Students in lab A can still connect. Contact [email]",
+  "aws_request": "14bb21b5-4af5-42dd-a710-eeb15d75c152",
+  "managed": {
+    "provider": "GitHub Copilot",
+    "selection": "auto",
+    "event": "assistant.message",
+    "id": "4a6707b6-1872-48c7-b51f-4854f3705cbd",
+    "time": "2026-12-31T16:11:11.584Z",
+    "usage": [
+      {
+        "model": "gpt-6-luna",
+        "inputTokens": 174,
+        "outputTokens": 93
+      }
+    ]
+  },
+  "decision": "analyst_review",
+  "routing": {
+    "team": "network",
+    "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+    "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+    "similarity": 0.40395
+  },
+  "handover": {
+    "symptoms": "All computers in lab B lost network access.",
+    "impact": "Students in lab A can still connect.",
+    "unknowns": "Cause and recovery time"
+  },
+  "status": "draft_ready"
+}

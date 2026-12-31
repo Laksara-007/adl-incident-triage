@@ -3,6 +3,7 @@ import argparse
 from datetime import datetime, timezone
 import json
 import os
+import re
 from pathlib import Path
 import signal
 import sys
@@ -89,12 +90,12 @@ def execute(sfn, machine, payload, label, running, expect_failure=False):
     record(label, execution=arn.split(":")[-1], states=states, status=status)
     if expect_failure:
         if status!="FAILED" or "Manual approval missing" not in execution.get("cause",""):
-            print(execution.get("error"),execution.get("cause","")[:500])
+            record("workflow_error",kind=execution.get("error"),detail=execution.get("cause","")[:350])
             raise RuntimeError("Expected the approval check to reject this model")
         record("release_rejected",reason="Manual approval missing")
         return
     if status!="SUCCEEDED":
-        print(execution.get("error"),execution.get("cause","")[:600])
+        record("workflow_error",kind=execution.get("error"),detail=execution.get("cause","")[:350])
         raise RuntimeError("Workflow failed")
     return json.loads(execution["output"])
 
@@ -119,7 +120,10 @@ def live_demo(services, out, release):
         try:
             response=services["bedrock-runtime"].converse(**params)
         except Exception as exc:
-            print("Bedrock:",getattr(exc,"response",{}).get("Error",{}).get("Message",type(exc).__name__)[:280])
+            issue=getattr(exc,"response",{}).get("Error",{})
+            # Operator-only diagnostic for the fixed synthetic fixture. Never expose this to analysts.
+            reason=re.sub(r"arn:aws[^ ]+|[0-9]{12}", "[resource]", issue.get("Message",""))[:460]
+            record("bedrock_error",code=issue.get("Code",type(exc).__name__),reason=reason)
             raise RuntimeError("Bedrock unavailable") from None
         record("bedrock_response",request=response["ResponseMetadata"]["RequestId"],
                stop=response["stopReason"],usage=response.get("usage",{}))

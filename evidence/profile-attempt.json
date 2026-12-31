@@ -1,0 +1,143 @@
+[
+  {
+    "time": "2026-12-31T15:49:59+00:00",
+    "event": "client_start",
+    "region": "us-east-1",
+    "request": "6dc4217e-8d4f-4377-bd43-d0253f51dd58"
+  },
+  {
+    "time": "2026-12-31T15:50:06+00:00",
+    "event": "release",
+    "execution": "f77db4e3-083b-44eb-b3e7-eea0b2e6c23f",
+    "states": [
+      "RequireApproval",
+      "PublishCandidate",
+      "TestFourTeams",
+      "PromoteLive",
+      "VerifyAlias"
+    ],
+    "status": "SUCCEEDED"
+  },
+  {
+    "time": "2026-12-31T15:50:06+00:00",
+    "event": "verified",
+    "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+    "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+    "qualifier": "1",
+    "test": 4,
+    "verify": 4
+  },
+  {
+    "time": "2026-12-31T15:50:06+00:00",
+    "event": "signed_inference",
+    "auth": "AWS SDK SigV4",
+    "alias": "live",
+    "executed_version": "1",
+    "request": "da693539-1a6d-46d7-94e4-a2b0863d0b03",
+    "team": "network",
+    "similarity": 0.40395,
+    "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+    "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50"
+  },
+  {
+    "time": "2026-12-31T15:50:06+00:00",
+    "event": "outbound",
+    "model": "us.amazon.nova-lite-v1:0",
+    "guardrail_version": "1",
+    "sanitised": "All computers in lab B lost network access. Students in lab A can still connect. Contact [email]"
+  },
+  {
+    "time": "2026-12-31T15:50:06+00:00",
+    "event": "bedrock_error",
+    "code": "ValidationException"
+  },
+  {
+    "time": "2026-12-31T15:50:06+00:00",
+    "event": "analyst_view",
+    "decision": "analyst_review",
+    "routing": {
+      "team": "network",
+      "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+      "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+      "similarity": 0.40395
+    },
+    "handover": null,
+    "status": "manual_handover"
+  },
+  {
+    "time": "2026-12-31T15:50:09+00:00",
+    "event": "signed_inference",
+    "auth": "AWS SDK SigV4",
+    "alias": "live",
+    "executed_version": "1",
+    "request": "e69965ee-b8e0-478b-bca7-8b413035f58e",
+    "team": "network",
+    "similarity": 0.40395,
+    "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+    "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50"
+  },
+  {
+    "time": "2026-12-31T15:50:09+00:00",
+    "event": "outbound",
+    "model": "us.amazon.nova-lite-v1:0",
+    "guardrail_version": "1",
+    "sanitised": "All computers in lab B lost network access. Students in lab A can still connect. Contact [email]"
+  },
+  {
+    "time": "2026-12-31T15:50:09+00:00",
+    "event": "bedrock_error",
+    "code": "ValidationException"
+  },
+  {
+    "time": "2026-12-31T15:50:09+00:00",
+    "event": "analyst_view",
+    "decision": "analyst_review",
+    "routing": {
+      "team": "network",
+      "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+      "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+      "similarity": 0.40395
+    },
+    "handover": null,
+    "status": "manual_handover"
+  },
+  {
+    "time": "2026-12-31T15:50:12+00:00",
+    "event": "signed_inference",
+    "auth": "AWS SDK SigV4",
+    "alias": "live",
+    "executed_version": "1",
+    "request": "06bb30bf-d74e-4a9b-b1b4-3f580f5ef6a6",
+    "team": "network",
+    "similarity": 0.40395,
+    "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+    "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50"
+  },
+  {
+    "time": "2026-12-31T15:50:12+00:00",
+    "event": "simulated_bedrock_timeout",
+    "decision": "analyst_review",
+    "routing": {
+      "team": "network",
+      "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+      "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+      "similarity": 0.40395
+    },
+    "handover": null,
+    "status": "manual_handover"
+  },
+  {
+    "time": "2026-12-31T15:50:12+00:00",
+    "event": "privacy_test",
+    "decision": "analyst_review",
+    "routing": null,
+    "handover": null,
+    "status": "privacy_hold"
+  },
+  {
+    "time": "2026-12-31T15:50:12+00:00",
+    "event": "incomplete",
+    "kind": "RuntimeError",
+    "detail": "Incomplete demonstration"
+  }
+]

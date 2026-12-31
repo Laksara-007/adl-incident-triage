@@ -1,0 +1,84 @@
+[
+  {
+    "time": "2026-12-31T15:48:27+00:00",
+    "event": "client_start",
+    "region": "us-east-1",
+    "request": "385e3456-84aa-414f-b1e3-f75a5295ed93"
+  },
+  {
+    "time": "2026-12-31T15:48:33+00:00",
+    "event": "build",
+    "execution": "cbf82e50-d709-4d14-a34d-374cae66e8a0",
+    "states": [
+      "Train",
+      "Evaluate",
+      "QualityGate",
+      "RegisterPending"
+    ],
+    "status": "SUCCEEDED"
+  },
+  {
+    "time": "2026-12-31T15:48:33+00:00",
+    "event": "registered",
+    "version": "061e2302-6274-45a7-b491-f13c2acb8c1f",
+    "digest": "91116fe0856066e2cffd11c2fec190e799de12bba1501f11e2e7d2e8062eff50",
+    "metrics": {
+      "count": 80,
+      "correct": 80,
+      "macro_f1": 1,
+      "network_cases": 20,
+      "network_recall": 1,
+      "per_team_f1": {
+        "access": 1,
+        "network": 1,
+        "application": 1,
+        "device": 1
+      },
+      "confusion": {
+        "access": {
+          "access": 20,
+          "network": 0,
+          "application": 0,
+          "device": 0,
+          "manual": 0
+        },
+        "network": {
+          "access": 0,
+          "network": 20,
+          "application": 0,
+          "device": 0,
+          "manual": 0
+        },
+        "application": {
+          "access": 0,
+          "network": 0,
+          "application": 20,
+          "device": 0,
+          "manual": 0
+        },
+        "device": {
+          "access": 0,
+          "network": 0,
+          "application": 0,
+          "device": 20,
+          "manual": 0
+        }
+      }
+    },
+    "state": "PENDING"
+  },
+  {
+    "time": "2026-12-31T15:48:40+00:00",
+    "event": "pending_release_check",
+    "execution": "30e7c2ab-4b83-4a1f-9eee-d1d4818764ec",
+    "states": [
+      "RequireApproval"
+    ],
+    "status": "FAILED"
+  },
+  {
+    "time": "2026-12-31T15:48:40+00:00",
+    "event": "release_rejected",
+    "reason": "Manual approval missing"
+  }
+]

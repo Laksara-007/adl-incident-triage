@@ -18,3 +18,4 @@ output/*
 !output/pdf/
 output/pdf/*
 !output/pdf/Technical-Decision-Note.pdf
+node_modules/

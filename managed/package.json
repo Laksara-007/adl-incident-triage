@@ -1,0 +1,7 @@
+{
+  "name": "adl-handover",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "dependencies": {"@github/copilot-sdk": "1.0.34"}
+}

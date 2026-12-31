@@ -1,3 +1,8 @@
+test_altered_fingerprint_cannot_be_replayed (tests.test_evidence.WorkflowTests.test_altered_fingerprint_cannot_be_replayed) ... ok
+test_evidence_matches_new_local_model_and_alias (tests.test_evidence.WorkflowTests.test_evidence_matches_new_local_model_and_alias) ... ok
+test_optional_combined_client (tests.test_evidence.WorkflowTests.test_optional_combined_client) ... ok
+test_packed_console_client (tests.test_evidence.WorkflowTests.test_packed_console_client) ... ok
+test_stack_resources_accounted_for (tests.test_evidence.WorkflowTests.test_stack_resources_accounted_for) ... ok
 test_compiled_aws_code (tests.test_service.DeploymentTests.test_compiled_aws_code) ... ok
 test_separate_release (tests.test_service.DeploymentTests.test_separate_release) ... ok
 test_unapproved_never_publishes (tests.test_service.DeploymentTests.test_unapproved_never_publishes) ... ok
@@ -17,6 +22,6 @@ test_unsafe_field_suppressed (tests.test_service.SafetyTests.test_unsafe_field_s
 test_wrong_version (tests.test_service.SafetyTests.test_wrong_version) ... ok
 
 ----------------------------------------------------------------------
-Ran 17 tests in 0.014s
+Ran 22 tests in 0.046s
 
 OK
